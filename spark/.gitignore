@@ -1,0 +1,4 @@
+# Artefacts de build et de test (le zip est reconstruit par scripts/02_run_spark.sh)
+dist/
+__pycache__/
+.pytest_cache/
