@@ -29,7 +29,7 @@ projet-dora/
 │   └── requirements-dev.txt
 ├── hive/                     00_settings_docker.hql, 01 à 06 (création), 10 à 12 (requêtes), README.md
 ├── hbase/                    01_create_tables.rb, 02_demo_lookups.rb
-└── docs/                     dossier de justification (voir plus bas)
+└── docs/                     00 à 08 : dossier de justification ; 09 : reproduire les preuves (voir plus bas)
 ```
 
 ## Prérequis
@@ -173,8 +173,7 @@ scripts/local_test.sh
 | [06-audit-et-tracabilite.md](docs/06-audit-et-tracabilite.md) | manifeste, résumé de run, contrôles, liens YARN |
 | [07-analyse-des-resultats.md](docs/07-analyse-des-resultats.md) | indicateurs observés et interprétation |
 | [08-limites-et-evolutions.md](docs/08-limites-et-evolutions.md) | limites et évolutions |
-| [09-demo-10-minutes.md](docs/09-demo-10-minutes.md) | script de démonstration et plan B |
-| [10-organisation-equipe.md](docs/10-organisation-equipe.md) | répartition, jalons, relectures |
+| [09-demonstration.md](docs/09-demonstration.md) | reproduire chaque preuve : commandes et résultats attendus |
 
 ## Critères d'évaluation : où ils sont traités
 
@@ -186,8 +185,8 @@ scripts/local_test.sh
 | Hive | `hive/*.hql` ; tables externes, réparation et contrôle des partitions, requêtes : [04](docs/04-hive.md) |
 | HBase | `hbase/*.rb` ; RowKey, familles, volumétrie : [05](docs/05-hbase.md) |
 | Traçabilité | [06](docs/06-audit-et-tracabilite.md) ; rejets : [02 §6](docs/02-schemas-et-qualite.md#6-stockage-des-rejets) |
-| Démonstration | [09](docs/09-demo-10-minutes.md), `scripts/05_demo.sh` |
-| Autonomie | [00](docs/00-decisions.md) (chaque choix relié à un fait mesuré), [07](docs/07-analyse-des-resultats.md), [08](docs/08-limites-et-evolutions.md), [10 §5](docs/10-organisation-equipe.md#5-préparer-la-soutenance) |
+| Démonstration | [09](docs/09-demonstration.md), `scripts/05_demo.sh` |
+| Autonomie | [00](docs/00-decisions.md) (chaque choix relié à un fait mesuré), [07](docs/07-analyse-des-resultats.md), [08](docs/08-limites-et-evolutions.md) |
 
 ## Équipe
 
