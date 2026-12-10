@@ -190,8 +190,10 @@ scripts/local_test.sh
 
 ## Équipe
 
-| Rôle | Périmètre | Nom |
-|---|---|---|
-| P1 | ingestion, qualité, audit Spark | à compléter |
-| P2 | indicateurs, incidents, Hive | à compléter |
-| P3 | HBase, scripts, démonstration | à compléter |
+Mohamed YATTASSAYE · Ibrahim NAZARI · Hadile KERRIT
+
+| Rôle | Périmètre |
+|---|---|
+| P1 | ingestion, qualité, audit Spark |
+| P2 | indicateurs, incidents, Hive |
+| P3 | HBase, scripts, démonstration |
